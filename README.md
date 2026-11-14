@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi! i am Yishak
 🔭 I’m currently working on<br>Python projects, small AI/ML experiments, and automation tools  turning ideas into code one commit at a time 🧠⚙️<br><br>👯 I’m looking to collaborate on<br>Beginner to intermediate Python projects, open source tools, and anything involving data, AI, or problem solving 🤝<br><br>🤝 I’m looking for help with<br>Machine Learning fundamentals, real world project structure, and improving clean, readable code 🧩<br><br>🌱 I’m currently learning<br>Python deeply, data science basics, and the foundations of AI & ML 📈🤖<br><br>💬 Ask me about<br>Python basics, starting projects as a student, learning tech from zero, or staying consistent when motivation disappears 🔥<br><br>⚡ Fun fact<br>I build projects while still in high school  future me will thank present me 😄⚡
 
 
